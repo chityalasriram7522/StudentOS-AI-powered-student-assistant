@@ -2,7 +2,7 @@
 
 **Live Frontend:** [https://student-os-ai-ai-powered-student-as.vercel.app](https://student-os-ai-ai-powered-student-as.vercel.app)
 
-**StudentOS AI** is a full-stack, multi-agent AI learning, coding, and career assistant for students, powered by **LangGraph**, **Google Gemini (`google-genai`)**, **FastAPI**, **SQLAlchemy / MySQL / SQLite**, **ChromaDB**, and **React + Tailwind CSS**.
+**StudentOS AI** is a full-stack, multi-agent AI learning, coding, and career assistant for students, powered by **LangGraph**, **Google Gemini (`google-genai`)**, **FastAPI**, **SQLAlchemy / MySQL / SQLite**, **ChromaDB**, and **React + Tailwind CSS.
 
 Instead of relying on one monolithic prompt, StudentOS AI uses a **LangGraph Orchestrator** and an **auto-discovered Agent Registry** to route requests across **6 specialized AI agents**, backed by persistent SQL memory, user-isolated RAG vector search, and deterministic Python scheduling/analytics.
 
