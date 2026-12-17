@@ -58,23 +58,23 @@ export default function Layout({ children }) {
   })
 
   const sidebarContent = (
-    <div className="flex h-full flex-col bg-forest-800 text-parchment-100 border-r-[1.5px] border-forest-900">
-      {/* Wooden Signpost Header */}
+    <div className="flex h-full flex-col bg-gradient-to-b from-[#6759c8] to-[#5144ad] text-white border-r border-[#5144ad]">
+      {/* Brand Header */}
       <div className="px-4 pt-5 pb-4">
         <div className="wood-sign rounded-2xl px-4 py-3 text-center">
-          <div className="flex items-center justify-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-50">
-            <Leaf className="h-3.5 w-3.5 text-amber-100" />
+          <div className="flex items-center justify-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-white/85">
+            <Leaf className="h-3.5 w-3.5 text-white" />
             <span>Welcome to</span>
           </div>
           <p className="mt-0.5 text-lg font-black tracking-tight text-white">
             StudentOS AI
           </p>
-          <p className="text-[11px] font-bold text-amber-100">Study Sanctuary</p>
+          <p className="text-[11px] font-semibold text-white/80">Smart Workspace</p>
         </div>
       </div>
 
       {/* Navigation */}
-      <nav className="flex-1 space-y-2 px-3 py-2 overflow-y-auto no-scrollbar">
+      <nav className="flex-1 space-y-1.5 px-3 py-2 overflow-y-auto no-scrollbar">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon
           const active = location.pathname === item.path
@@ -83,16 +83,16 @@ export default function Layout({ children }) {
               key={item.path}
               to={item.path}
               onClick={() => setMobileOpen(false)}
-              className={`flex items-center justify-between rounded-2xl px-3.5 py-2.5 text-sm font-bold transition-all border-[1.5px] ${
+              className={`flex items-center justify-between rounded-2xl px-3.5 py-2.5 text-sm font-bold transition-all ${
                 active
-                  ? 'bg-parchment-50 text-forest-900 border-forest-900 shadow-[0_4px_0_#213728]'
-                  : 'bg-forest-700/60 text-parchment-100 border-forest-900/40 hover:border-parchment-200/40 hover:bg-forest-700'
+                  ? 'bg-white text-[#5144ad] shadow-md'
+                  : 'text-white/85 hover:bg-white/10 hover:text-white'
               }`}
             >
               <span className="flex items-center gap-3">
                 <span
-                  className={`flex h-7 w-7 items-center justify-center rounded-xl border transition ${
-                    active ? 'bg-brand-100 text-brand-600 border-forest-900' : 'bg-forest-900/40 text-brand-200 border-transparent'
+                  className={`flex h-7 w-7 items-center justify-center rounded-xl transition ${
+                    active ? 'bg-[#f3f1ff] text-[#6759c8]' : 'bg-white/10 text-white/90'
                   }`}
                 >
                   <Icon className="h-4 w-4 shrink-0" />
@@ -100,7 +100,7 @@ export default function Layout({ children }) {
                 <span>{item.label}</span>
               </span>
               {item.soon && (
-                <span className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-amber-100 text-amber-800 border border-forest-900">
+                <span className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide bg-[#ff789c] text-white">
                   Soon
                 </span>
               )}
@@ -111,12 +111,12 @@ export default function Layout({ children }) {
 
       {/* Daily Study Tip Box */}
       <div className="p-3.5">
-        <div className="rounded-2xl bg-forest-700 border-[1.5px] border-forest-900 shadow-[0_3px_0_#213728] p-3.5 text-xs">
-          <div className="flex items-center gap-1.5 font-extrabold text-amber-100 mb-1">
-            <Sprout className="h-4 w-4 text-brand-200" />
+        <div className="rounded-2xl bg-white/12 border border-white/20 p-3.5 text-xs">
+          <div className="flex items-center gap-1.5 font-extrabold text-white mb-1">
+            <Sprout className="h-4 w-4 text-[#ff9ebb]" />
             <span>Daily Tip</span>
           </div>
-          <p className="text-parchment-100 font-semibold leading-relaxed">
+          <p className="text-white/85 font-medium leading-relaxed">
             Review weak topics in the last 20% of your plan to lock in long-term recall!
           </p>
         </div>
@@ -149,7 +149,7 @@ export default function Layout({ children }) {
 
       {/* Main area */}
       <div className="flex flex-1 flex-col min-w-0 h-full overflow-hidden">
-        <header className="shrink-0 z-30 flex h-14 sm:h-16 items-center justify-between border-b-[1.5px] border-forest-900 bg-parchment-50 px-3 sm:px-6">
+        <header className="shrink-0 z-30 flex h-14 sm:h-16 items-center justify-between border-b border-parchment-300 bg-white px-3 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileOpen(true)}

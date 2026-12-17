@@ -10,15 +10,15 @@
     overflow: hidden;
   }
   body {
-    background-color: #efe9d6;
-    color: #213728;
+    background-color: #f2f4fa;
+    color: #1e1b3a;
     font-family: 'Nunito', 'Quicksand', Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
   }
 
-  /* Sleek, grab-friendly scrollbars matching the Sherwood Island palette */
+  /* Sleek, grab-friendly scrollbars matching the Royal Iris Purple palette */
   * {
     scrollbar-width: thin;
-    scrollbar-color: rgba(53, 94, 64, 0.35) transparent;
+    scrollbar-color: rgba(103, 89, 200, 0.32) transparent;
   }
 
   *::-webkit-scrollbar {
@@ -31,12 +31,12 @@
   }
 
   *::-webkit-scrollbar-thumb {
-    background-color: rgba(53, 94, 64, 0.32);
+    background-color: rgba(103, 89, 200, 0.28);
     border-radius: 9999px;
   }
 
   *::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(53, 94, 64, 0.58);
+    background-color: rgba(81, 68, 173, 0.52);
   }
 }
 
@@ -50,62 +50,66 @@
 }
 
 .wood-sign {
-  background: linear-gradient(180deg, #b88758 0%, #98693e 100%);
-  border: 2px solid #5b3b1e;
-  box-shadow: 0 4px 0 #5b3b1e;
+  background: linear-gradient(135deg, #7869d6 0%, #5144ad 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 8px 20px rgba(81, 68, 173, 0.25);
 }
 
 .parchment-card {
-  background-color: #fcfaf2;
-  border: 1.5px solid #213728;
-  box-shadow: 0 4px 0 #213728;
+  background-color: #ffffff;
+  border: 1px solid #e6e8f2;
+  box-shadow: 0 8px 24px rgba(103, 89, 200, 0.06);
 }
 
 .woodland-banner {
-  background: linear-gradient(135deg, #dce9d5 0%, #c6dcb9 52%, #f7f0dc 100%);
-  border: 1.5px solid #213728;
-  box-shadow: 0 5px 0 #213728;
+  background: linear-gradient(135deg, #7869d6 0%, #6759c8 55%, #5144ad 100%);
+  border: 1px solid #6759c8;
+  box-shadow: 0 12px 28px rgba(81, 68, 173, 0.18);
+  color: #ffffff;
+}
+
+.woodland-banner h2,
+.woodland-banner p,
+.woodland-banner svg {
+  color: #ffffff;
 }
 
 .smart-orchid-card {
-  background: linear-gradient(135deg, #e2ecd9 0%, #f7f3e6 100%);
-  border: 1.5px solid #213728;
-  box-shadow: 0 3px 0 #213728;
+  background: linear-gradient(135deg, #ff789c 0%, #ff5c8d 100%);
+  border: 1px solid #ff6b94;
+  box-shadow: 0 8px 20px rgba(255, 92, 141, 0.2);
+  color: #ffffff;
+}
+
+.smart-orchid-card p {
+  color: #ffffff;
 }
 
 .smart-lavender-card {
-  background: #f3f7f0;
-  border: 1.5px solid #213728;
-  box-shadow: 0 3px 0 #213728;
+  background: #f3f1ff;
+  border: 1px solid #e6e2ff;
+  box-shadow: 0 4px 12px rgba(103, 89, 200, 0.06);
 }
 
 .smart-butter-card {
-  background: linear-gradient(135deg, #f6e7be 65%, #e2ecd9 100%);
-  border: 1.5px solid #213728;
-  box-shadow: 0 3px 0 #213728;
+  background: #ffe4ec;
+  border: 1px solid #ffc8d9;
+  box-shadow: 0 4px 12px rgba(255, 92, 141, 0.08);
 }
 
 .smart-progress-track {
-  background-color: #e2ecd9;
-  background-image: repeating-linear-gradient(
-    -45deg,
-    rgba(53, 94, 64, 0.14),
-    rgba(53, 94, 64, 0.14) 4px,
-    transparent 4px,
-    transparent 8px
-  );
+  background-color: #e6e8f2;
 }
 
 .smart-progress-fill {
-  background: linear-gradient(90deg, #c5dab4 0%, #4c7a56 60%, #355e40 100%);
+  background: linear-gradient(90deg, #22c55e 0%, #16a34a 100%);
 }
 
-/* Sherwood Island container colors with tactile shapes across all 6 agent pages */
 main input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
 main select,
 main textarea {
-  border-width: 1.5px;
-  border-color: #213728;
+  border-width: 1px;
+  border-color: #dfe2ef;
   border-radius: 0.875rem;
 }
 
@@ -113,27 +117,27 @@ main button.bg-brand-600,
 main button.bg-forest-800,
 main a.bg-brand-600,
 main a.bg-forest-800 {
-  border: 1.5px solid #213728;
-  box-shadow: 0 3px 0 #213728;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  border: 1px solid transparent;
+  box-shadow: 0 6px 16px rgba(103, 89, 200, 0.22);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
 }
 
 main button.bg-brand-600:active:not(:disabled),
 main button.bg-forest-800:active:not(:disabled) {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 #213728;
+  transform: translateY(1px);
+  box-shadow: 0 2px 8px rgba(103, 89, 200, 0.18);
 }
 
 main .bg-parchment-100 {
-  background-color: #f7f3e6;
+  background-color: #f7f8fc;
 }
 
 main .bg-amber-50 {
-  background-color: #f6e7be;
-  border-color: #213728;
+  background-color: #fff1f5;
+  border-color: #ffc8d9;
 }
 
 main .bg-emerald-50 {
-  background-color: #e2ecd9;
-  border-color: #213728;
+  background-color: #f3f1ff;
+  border-color: #cfc8ff;
 }

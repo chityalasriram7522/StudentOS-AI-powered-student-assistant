@@ -104,15 +104,15 @@ export default function ProgressPage() {
             <div className="h-64 pt-2">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={data.study_hours_by_day}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#e3dbc3" />
-                  <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#213728' }} />
-                  <YAxis tick={{ fontSize: 11, fill: '#213728' }} unit="h" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#e6e8f2" />
+                  <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#1e1b3a' }} />
+                  <YAxis tick={{ fontSize: 11, fill: '#1e1b3a' }} unit="h" />
                   <Tooltip
                     formatter={(val, name) => [`${val} hrs`, name === 'hours' ? 'Completed' : 'Planned']}
                   />
                   <Legend formatter={(v) => (v === 'hours' ? 'Completed' : 'Planned')} />
-                  <Bar dataKey="planned_hours" fill="#c5dab4" stroke="#213728" strokeWidth={1.5} radius={[12, 12, 0, 0]} />
-                  <Bar dataKey="hours" fill="#355e40" stroke="#213728" strokeWidth={1.5} radius={[12, 12, 0, 0]} />
+                  <Bar dataKey="planned_hours" fill="#cfc8ff" radius={[10, 10, 0, 0]} />
+                  <Bar dataKey="hours" fill="#6759c8" radius={[10, 10, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -136,12 +136,12 @@ export default function ProgressPage() {
             <div className="h-64 pt-2">
               <ResponsiveContainer width="100%" height="100%">
                 <LineChart data={data.quiz_scores_over_time}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#e3dbc3" />
-                  <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#213728' }} />
-                  <YAxis domain={[0, 100]} tick={{ fontSize: 11, fill: '#213728' }} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#e6e8f2" />
+                  <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#1e1b3a' }} />
+                  <YAxis domain={[0, 100]} tick={{ fontSize: 11, fill: '#1e1b3a' }} unit="%" />
                   <Tooltip formatter={(val) => [`${val}%`, 'Quiz Score']} />
-                  <ReferenceLine y={70} stroke="#b88758" strokeDasharray="4 4" label={{ value: '70% Goal', fontSize: 10, fill: '#754d29' }} />
-                  <Line type="monotone" dataKey="score" stroke="#355e40" strokeWidth={3} dot={{ r: 5, fill: '#4c7a56' }} />
+                  <ReferenceLine y={70} stroke="#22c55e" strokeDasharray="4 4" label={{ value: '70% Goal', fontSize: 10, fill: '#16a34a' }} />
+                  <Line type="monotone" dataKey="score" stroke="#ff5c8d" strokeWidth={3} dot={{ r: 5, fill: '#6759c8' }} />
                 </LineChart>
               </ResponsiveContainer>
             </div>

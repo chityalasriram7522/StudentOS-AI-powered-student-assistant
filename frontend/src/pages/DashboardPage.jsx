@@ -90,7 +90,7 @@ export default function DashboardPage() {
           <button
             type="submit"
             disabled={chatMutation.isPending}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-forest-800 px-5 py-3 text-sm font-bold text-parchment-50 hover:bg-forest-700 disabled:opacity-60 shadow-md"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-wood-600 px-5 py-3 text-sm font-bold text-white hover:bg-wood-700 disabled:opacity-60 shadow-md"
           >
             <Send className="h-4 w-4" />
             {chatMutation.isPending ? 'Orchestrating...' : 'Ask StudentOS'}
